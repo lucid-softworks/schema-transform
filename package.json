@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/schema-transform",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Refinement, transformation, preprocessing, defaults, and schema pipelines.",
   "keywords": [
     "javascript",
